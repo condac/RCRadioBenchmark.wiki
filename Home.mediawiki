@@ -36,4 +36,13 @@ Welcome to the RCRadioBenchmark wiki!
 | 13.4
 | 39.4
 | 
+|- 
+| 27MHz rtr radio
+| none
+| TR202A
+| 52
+| 28.94
+| 19.08
+| 37.46
+| Super consistent
 |}
