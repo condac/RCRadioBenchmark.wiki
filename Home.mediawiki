@@ -1,0 +1,39 @@
+Welcome to the RCRadioBenchmark wiki!
+
+{| class="wikitable"
+!Radio
+!Firmware
+!Receiver
+!Servo update rate
+!avg delay
+!min delay
+!max delay
+!notes
+|- 
+| Trackstar TS4G 
+| stock
+| non gyro
+| 55
+| 26.4
+| 10.7
+| 40.7
+| 
+|- 
+| Flysky GT3B 
+| stock
+| fs-gr3e
+| 64
+| 44.5
+| 28.15
+| 60.85
+| 
+|- 
+| Flysky GT3B 
+| custom v061
+| fs-gr3e
+| 64
+| 28.2
+| 13.4
+| 39.4
+| 
+|}
