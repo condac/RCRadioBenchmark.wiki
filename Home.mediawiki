@@ -45,4 +45,13 @@ Welcome to the RCRadioBenchmark wiki!
 | 19.08
 | 37.46
 | Super consistent
+|- 
+| Taranis X9D
+| 2.1.7
+| D4R-II
+| 56
+| 32.73
+| 17.2
+| 54.3
+| analog servo output
 |}
