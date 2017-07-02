@@ -54,4 +54,13 @@ Welcome to the RCRadioBenchmark wiki!
 | 17.2
 | 54.3
 | analog servo output
+|- 
+| Futaba 4PK
+| 
+| R614FS
+| 300
+| 10.29
+| 6.25
+| 18.86
+| 
 |}
