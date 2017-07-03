@@ -24,7 +24,7 @@ Welcome to the RCRadioBenchmark wiki!
 | Flysky GT3B 
 | stock
 | fs-gr3e
-| 64
+| 62.5
 | One by one
 | 44.5
 | 28.15
@@ -34,7 +34,7 @@ Welcome to the RCRadioBenchmark wiki!
 | Flysky GT3B 
 | custom v061
 | fs-gr3e
-| 64
+| 62.5
 | One by one
 | 28.2
 | 13.4
