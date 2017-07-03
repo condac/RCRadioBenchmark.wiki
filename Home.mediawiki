@@ -70,4 +70,14 @@ Welcome to the RCRadioBenchmark wiki!
 | 6.25
 | 18.86
 | 
+|- 
+| Futaba 4PK
+| 
+| R604FS
+| 300
+| Parallel
+| 11.2
+| 7.22
+| 20.62
+| 
 |}
