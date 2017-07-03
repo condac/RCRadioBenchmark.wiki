@@ -1,6 +1,6 @@
 Welcome to the RCRadioBenchmark wiki!
 
-{| class="wikitable"
+{| style="font-size:50%" cellpadding="0"
 !Radio
 !Firmware
 !Receiver
