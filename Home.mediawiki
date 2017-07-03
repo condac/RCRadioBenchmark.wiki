@@ -14,7 +14,7 @@ Welcome to the RCRadioBenchmark wiki!
 | Trackstar TS4G 
 | stock
 | R4EH-H
-| 55
+| 55.5
 | One by one
 | 26.4
 | 10.7
