@@ -64,7 +64,7 @@ Welcome to the RCRadioBenchmark wiki!
 | Futaba 4PK
 | 
 | R614FS
-| 300
+| 303
 | Parallel
 | 10.29
 | 6.25
@@ -74,7 +74,7 @@ Welcome to the RCRadioBenchmark wiki!
 | Futaba 4PK
 | 
 | R604FS
-| 300
+| 303
 | Parallel
 | 11.2
 | 7.22
